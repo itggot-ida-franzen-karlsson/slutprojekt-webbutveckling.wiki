@@ -10,7 +10,7 @@ Min idé är en form av ett så kallat "artgallery". Syftet med sidan är att vi
 
 # Domskript
 
-Jag tänker att domskriptet jag ska använda mig av kommer vara en dropdown meny på mobilsidan och parallax på sidan med mitt bildgalleri för att få med lite mer avancerat domskript.
+~~Jag tänker att domskriptet ska vara i form av en dropdown meny på desktopsidan och en vanlig hamburgermeny på mobilsidan.~~ Jag tänker att domskriptet jag ska använda mig av kommer vara en dropdown meny på mobilsidan och parallax på sidan med mitt bildgalleri för att få med lite mer avancerat domskript.
 
 # Bildbehandling
 
