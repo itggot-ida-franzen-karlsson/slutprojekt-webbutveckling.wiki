@@ -17,6 +17,15 @@
 ## Vad ska jag göra nästa gång?
 * Nästa gång ska jag börja sätt upp mitt grid och skriva hemsidan. Så nu är allt förarbete och planering klart.
 
+# 2018-05-04
+## Vad har jag gjort idag?
+* Gjort klart mitt grid för index.html och börjat på mq. 
+* Satte upp min meny hemma.
+## Vad har jag lärt mig?
+* Att man kan göra former direkt i css, lite coolt när bilden inte passar ens div..
+## Vad ska jag göra nästa gång?
+* Fortsätta med mina sidor, ska börja med att göra klart mq för startsidan
+
 Mall:
 # 2018-
 ## Vad har jag gjort idag?
