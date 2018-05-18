@@ -26,6 +26,14 @@
 ## Vad ska jag göra nästa gång?
 * Fortsätta med mina sidor, ska börja med att göra klart mq för startsidan
 
+# 2018-05-18
+## Vad har jag gjort idag?
+* Fixat färger och bilder samt börjat kolla mer på design efter min stilguide från gränssnittsdesignen.
+## Vad har jag lärt mig?
+* Att whitespace kan gå lite för långt...
+## Vad ska jag göra nästa gång?
+* Nästa gång ska jag styla färdigt min index sida och fixa klart mq så jag kan fixa de andra sidorna.
+
 Mall:
 # 2018-
 ## Vad har jag gjort idag?
