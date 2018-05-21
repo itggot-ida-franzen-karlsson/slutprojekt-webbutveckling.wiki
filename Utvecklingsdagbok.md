@@ -34,6 +34,14 @@
 ## Vad ska jag göra nästa gång?
 * Nästa gång ska jag styla färdigt min index sida och fixa klart mq så jag kan fixa de andra sidorna.
 
+# 2018-05-21
+## Vad har jag gjort idag?
+* Photoshopat, fixade bilden jag ska ha för min parallax och skrivit om min meny samt lagt in bilder, permanenta färger etc.
+## Vad har jag lärt mig?
+* Har nog mer frågor än vad jag lärt mig, men det ska undersökas imorgon.
+## Vad ska jag göra nästa gång?
+* Jag ska börja med att fixa klart min meny så den stämmer helt med bilder osv. Därefter ska jag lägga in de nya sidorna.
+
 Mall:
 # 2018-
 ## Vad har jag gjort idag?
