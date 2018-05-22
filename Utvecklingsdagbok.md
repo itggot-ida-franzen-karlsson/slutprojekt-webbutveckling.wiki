@@ -42,6 +42,14 @@
 ## Vad ska jag göra nästa gång?
 * Jag ska börja med att fixa klart min meny så den stämmer helt med bilder osv. Därefter ska jag lägga in de nya sidorna.
 
+# 2018-05-22
+## Vad har jag gjort idag?
+* Idag har jag fixat min sida nr två och haft problem basically. Har fixat lite med mina menyer och jobbar fortfarande på att få saker och ting att stämma.
+## Vad har jag lärt mig?
+* Att inline är det bästa som finns, typ efter parallax då...
+## Vad ska jag göra nästa gång?
+* Har en TODO för morgondagen. Siktar på att bli klar med all css för layout.html så jag bara kan köra på med resten som är kvar i sidorna.
+
 Mall:
 # 2018-
 ## Vad har jag gjort idag?
