@@ -50,6 +50,18 @@
 ## Vad ska jag göra nästa gång?
 * Har en TODO för morgondagen. Siktar på att bli klar med all css för layout.html så jag bara kan köra på med resten som är kvar i sidorna.
 
+# 2018-05-24
+## Vad har jag gjort idag?
+* Fixat en bild med Photoshop
+* Lagt till contact, analog och digital delsidorna
+* Fixat mobilmenyn och satt position fixed för desktopmenyn
+* Börjat leka runt lite med js och css för att komma på hur man gör parallax
+## Vad har jag lärt mig?
+* Hur man sätter ett lager i ps till en clipping group på ett annat lager
+## Vad ska jag göra nästa gång?
+* Imorgon ska jag kolla upp de sista grejerna under lektionen som jag inte fått ordning på själv
+* Spela in testkörning (genomgång av hemsidan
+
 Mall:
 # 2018-
 ## Vad har jag gjort idag?
