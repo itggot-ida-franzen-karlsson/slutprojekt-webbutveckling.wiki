@@ -60,7 +60,7 @@
 * Hur man sätter ett lager i ps till en clipping group på ett annat lager
 ## Vad ska jag göra nästa gång?
 * Imorgon ska jag kolla upp de sista grejerna under lektionen som jag inte fått ordning på själv
-* Spela in testkörning (genomgång av hemsidan
+* Spela in testkörning (genomgång av hemsidan)
 
 Mall:
 # 2018-
