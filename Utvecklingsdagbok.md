@@ -1,4 +1,4 @@
-_Det var runtime error på minifier.rb så kunde inte minifiera mittprojekt, hoppas det funkar trots allt!_
+_Det var runtime error på minifier.rb så kunde inte minifiera mitt projekt, hoppas det funkar trots allt!_
 
 # 2018-05-25
 ## Vad har jag gjort idag?
