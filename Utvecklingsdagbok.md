@@ -62,6 +62,13 @@
 * Imorgon ska jag kolla upp de sista grejerna under lektionen som jag inte fått ordning på själv
 * Spela in testkörning (genomgång av hemsidan)
 
+# 2018-05-25
+## Vad har jag gjort idag?
+* Lagt in parallax och börjat fixa om mina ikoner under gallery
+## Vad har jag lärt mig?
+* Att man ska sätta rätt path till en bild om man vill se den..
+## Vad ska jag göra nästa gång?
+* Inget, sluttt :)
 Mall:
 # 2018-
 ## Vad har jag gjort idag?
